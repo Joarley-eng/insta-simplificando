@@ -31,9 +31,10 @@
       "data": "2026-11-28",
       "arquivo": "posts/004-regra-potencia.jpg",
       "nivel": "SUPERIOR",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "A regra de derivada que você mais vai usar no Cálculo 1 🧠\n\nd/dx (xⁿ) = n · xⁿ⁻¹\n\nO expoente desce multiplicando e o novo expoente fica um a menos.\n• (x³)' = 3x²\n• (5x²)' = 10x\n• (x)' = 1\n• constante → derivada zero\n\n📌 Salva pra consultar na hora da lista de exercícios.\n\n#calculo #calculo1 #derivadas #engenharia #faculdade #matematica",
-      "alt": "Regra da potência para derivadas, d/dx de x elevado a n é n vezes x elevado a n menos 1, com quatro exemplos."
+      "alt": "Regra da potência para derivadas, d/dx de x elevado a n é n vezes x elevado a n menos 1, com quatro exemplos.",
+      "media_id": "18119339564018793"
     },
     {
       "data": "2026-11-29",
