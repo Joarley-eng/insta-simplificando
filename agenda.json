@@ -40,10 +40,11 @@
       "data": "2026-11-29",
       "arquivo": "posts/005-desafio-pa.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Desafio de domingo 🧩\n\nNa sequência 3, 7, 11, 15, ... qual é o 20º termo?\n\nA) 76   B) 79   C) 80   D) 83\n\nDica: a razão é a diferença entre dois termos seguidos.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #progressaoaritmetica #desafiomatematico #ensinomedio #estudos",
       "alt": "Desafio de progressão aritmética: na sequência 3, 7, 11, 15, qual é o vigésimo termo? Alternativas 76, 79, 80 e 83.",
-      "comentario_dia_seguinte": "✅ Resolução: a razão é r = 7 − 3 = 4. Pela fórmula aₙ = a₁ + (n − 1)·r: a₂₀ = 3 + 19·4 = 3 + 76 = 79. Resposta: letra B!"
+      "comentario_dia_seguinte": "✅ Resolução: a razão é r = 7 − 3 = 4. Pela fórmula aₙ = a₁ + (n − 1)·r: a₂₀ = 3 + 19·4 = 3 + 76 = 79. Resposta: letra B!",
+      "media_id": "18145408468712893"
     },
     {
       "data": "2026-11-30",
