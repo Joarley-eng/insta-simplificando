@@ -60,9 +60,10 @@
       "data": "2026-12-01",
       "arquivo": "posts/007-angulos-notaveis.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "A tabela que aparece em toda prova de trigonometria 📐\n\nSeno, cosseno e tangente de 30°, 45° e 60°.\n\nTruque pra nunca esquecer: no seno os numeradores vão √1, √2, √3 (sempre sobre 2). No cosseno é a mesma coisa ao contrário. E a tangente é seno ÷ cosseno.\n\n📌 Salva e manda pra quem tá estudando trigonometria.\n\n#trigonometria #matematica #ensinomedio #angulosnotaveis #estudos",
-      "alt": "Tabela de seno, cosseno e tangente dos ângulos de 30, 45 e 60 graus."
+      "alt": "Tabela de seno, cosseno e tangente dos ângulos de 30, 45 e 60 graus.",
+      "media_id": "17960905866272346"
     },
     {
       "data": "2026-12-02",
