@@ -78,9 +78,10 @@
       "data": "2026-12-03",
       "arquivo": "posts/009-bhaskara-passo-a-passo.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Bhaskara sem mistério, em 4 passos 📝\n\nExemplo: x² − 5x + 6 = 0\n1. a = 1, b = −5, c = 6\n2. Δ = b² − 4ac = 25 − 24 = 1\n3. x = (5 ± 1) / 2\n4. x₁ = 3 e x₂ = 2\n\nE sempre confira: substitua a raiz na equação e veja se dá zero.\n\n📌 Salva pra usar na próxima lista de exercícios!\n\n#matematica #bhaskara #equacaodosegundograu #ensinomedio #funcaoquadratica #estudos",
-      "alt": "Passo a passo da fórmula de Bhaskara resolvendo x² − 5x + 6 = 0: a = 1, b = −5, c = 6, delta igual a 1 e raízes 3 e 2."
+      "alt": "Passo a passo da fórmula de Bhaskara resolvendo x² − 5x + 6 = 0: a = 1, b = −5, c = 6, delta igual a 1 e raízes 3 e 2.",
+      "media_id": "18122367343781951"
     },
     {
       "data": "2026-12-04",
