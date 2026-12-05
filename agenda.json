@@ -96,9 +96,10 @@
       "data": "2026-12-05",
       "arquivo": "posts/011-tabela-derivadas.jpg",
       "nivel": "SUPERIOR",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "As derivadas que você vai usar o semestre inteiro 📋\n\nConstante → 0\nxⁿ → n·xⁿ⁻¹\neˣ → eˣ\nln x → 1/x\nsen x → cos x\ncos x → −sen x\n\nE dá pra derivar termo a termo: (3x² + sen x)' = 6x + cos x.\n\n📌 Salva e deixa no topo da galeria pra hora da prova de Cálculo.\n\n#calculo #calculo1 #derivadas #faculdade #engenharia #matematica",
-      "alt": "Tabela de derivadas: constante tem derivada 0, x elevado a n vira n vezes x elevado a n menos 1, e elevado a x vira e elevado a x, ln x vira 1 sobre x, seno vira cosseno e cosseno vira menos seno."
+      "alt": "Tabela de derivadas: constante tem derivada 0, x elevado a n vira n vezes x elevado a n menos 1, e elevado a x vira e elevado a x, ln x vira 1 sobre x, seno vira cosseno e cosseno vira menos seno.",
+      "media_id": "18085054322382304"
     },
     {
       "data": "2026-12-06",
