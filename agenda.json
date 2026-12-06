@@ -134,6 +134,64 @@
       "status": "aprovado",
       "legenda": "Logaritmo em 1 imagem 🔢\n\nlog₂ 8 = 3 porque 2³ = 8. O logaritmo é só o EXPOENTE!\n\nAs 3 propriedades que resolvem quase tudo:\n• log(a·b) = log a + log b\n• log(a/b) = log a − log b\n• log(aⁿ) = n · log a\n\n📌 Salva pra revisar antes da prova.\n\n#matematica #logaritmo #ensinomedio #funcaologaritmica #estudos #exatas",
       "alt": "Resumo de logaritmo: log na base 2 de 8 é 3 porque 2 ao cubo é 8, e as propriedades do produto, da divisão e da potência."
+    },
+    {
+      "data": "2026-12-10",
+      "arquivo": "posts/016-mmc-passo-a-passo.jpg",
+      "nivel": "FUNDAMENTAL",
+      "status": "aprovado",
+      "legenda": "MMC passo a passo, sem decoreba 🧮\n\nPra achar o MMC(12, 18):\n1️⃣ Coloque os números lado a lado\n2️⃣ Divida pelos primos (2, 3, 5...) enquanto der\n3️⃣ Se um número não dividir, ele desce igual\n4️⃣ Quando tudo virar 1, multiplique os divisores\n\nMMC = 2 · 2 · 3 · 3 = 36\n\n💬 Sua vez: quanto é o MMC(8, 12)? Responde aqui embaixo 👇\n\n#matematica #mmc #ensinofundamental #matematicabasica #reforcoescolar #estudos",
+      "alt": "Passo a passo do MMC de 12 e 18 por decomposição simultânea: divisões por 2, 2, 3 e 3 até chegar em 1, resultando em MMC igual a 36."
+    },
+    {
+      "data": "2026-12-11",
+      "arquivo": "posts/017-regra-da-cadeia.jpg",
+      "nivel": "SUPERIOR",
+      "status": "aprovado",
+      "legenda": "Regra da cadeia em 3 passos 🔗\n\nFunção dentro de função? Deriva a de fora, mantém a de dentro e multiplica pela derivada de dentro.\n\nh(x) = (3x² + 1)⁴\n1. Fora: u⁴ | dentro: 3x² + 1\n2. 4 · (3x² + 1)³\n3. × 6x\n\nh'(x) = 24x · (3x² + 1)³\n\n📌 Salva pra usar na próxima lista de Cálculo!\n\n#calculo #calculo1 #derivadas #regradacadeia #faculdade #engenharia",
+      "alt": "Passo a passo da regra da cadeia derivando h de x igual a 3x ao quadrado mais 1, elevado a 4, com resultado 24x vezes 3x ao quadrado mais 1, elevado ao cubo."
+    },
+    {
+      "data": "2026-12-12",
+      "arquivo": "posts/018-juros-simples-compostos.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Juros simples × juros compostos 💰\n\nR$ 1.000 a 10% ao mês:\n• Simples: juro sempre sobre os R$ 1.000 → 1.100, 1.200, 1.300, 1.400\n• Compostos: juro sobre o valor acumulado → 1.100, 1.210, 1.331, 1.464,10\n\nNo começo parece igual, mas com o tempo os compostos disparam.\n\n📌 Salva essa tabela e manda pra quem tá estudando matemática financeira.\n\n#matematica #jurossimples #juroscompostos #matematicafinanceira #ensinomedio #estudos",
+      "alt": "Tabela comparando juros simples e compostos de R$ 1.000 a 10% ao mês por 4 meses: simples chega a 1.400 e compostos a 1.464,10, com as fórmulas M = C(1 + it) e M = C(1 + i) elevado a t."
+    },
+    {
+      "data": "2026-12-13",
+      "arquivo": "posts/019-desafio-equacao-1grau.jpg",
+      "nivel": "FUNDAMENTAL",
+      "status": "aprovado",
+      "legenda": "Desafio de domingo 🧩\n\nPensei em um número, dobrei e somei 7. Deu 31. Em que número eu pensei?\n\nA) 10   B) 12   C) 14   D) 19\n\nDica: chame o número de x e monte a equação.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #equacao #desafiomatematico #ensinofundamental #estudos",
+      "alt": "Desafio de equação do primeiro grau: pensei em um número, dobrei e somei 7, deu 31. Alternativas 10, 12, 14 e 19.",
+      "comentario_dia_seguinte": "✅ Resolução: chamando o número de x, temos 2x + 7 = 31. Então 2x = 31 − 7 = 24, e x = 24 ÷ 2 = 12. Conferindo: 2 · 12 + 7 = 31. Resposta: letra B!"
+    },
+    {
+      "data": "2026-12-14",
+      "arquivo": "posts/020-arranjo-combinacao-permutacao.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Arranjo, combinação ou permutação? 🤔\n\nA pergunta que resolve: a ORDEM importa?\n• Usa todos os elementos → permutação (anagramas de AMOR: 4! = 24)\n• Escolhe alguns e a ordem importa → arranjo (pódio com 5 atletas: 5·4·3 = 60)\n• Escolhe alguns e a ordem não importa → combinação (dupla entre 5 pessoas: 10)\n\n💬 Escolher 3 sabores de sorvete entre 6 é arranjo ou combinação? Comenta!\n\n#matematica #analisecombinatoria #combinatoria #ensinomedio #estudos #exatas",
+      "alt": "Resumo de análise combinatória com permutação, arranjo e combinação, suas fórmulas e exemplos: anagramas de AMOR igual a 24, pódio com 5 atletas igual a 60 e duplas entre 5 pessoas igual a 10."
+    },
+    {
+      "data": "2026-12-15",
+      "arquivo": "posts/021-integracao-por-partes.jpg",
+      "nivel": "SUPERIOR",
+      "status": "aprovado",
+      "legenda": "Integração por partes: quem é o u? 🤯\n\n∫ u dv = u·v − ∫ v du\n\nUse o LIATE: Logarítmica, Inversa trigonométrica, Algébrica, Trigonométrica, Exponencial. O que aparece primeiro na lista vira u.\n\nEm ∫ x·eˣ dx: x é algébrica (A) e vem antes da exponencial (E), então u = x.\nResultado: x·eˣ − eˣ + C\n\n📌 Salva pra hora da prova de Cálculo!\n\n#calculo #calculo2 #integral #integracaoporpartes #faculdade #engenharia",
+      "alt": "Macete LIATE para integração por partes, com a fórmula integral de u dv igual a u v menos integral de v du e o exemplo integral de x vezes e elevado a x, que dá x e elevado a x menos e elevado a x mais C."
+    },
+    {
+      "data": "2026-12-16",
+      "arquivo": "posts/022-desafio-vertice-parabola.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Desafio da semana 🧩\n\nQual é o vértice da parábola f(x) = x² − 4x + 3?\n\nA) (2, −1)   B) (−2, 15)   C) (1, 0)   D) (4, 3)\n\nDica: comece pelo x do vértice, xᵥ = −b/2a, e depois calcule f(xᵥ).\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #funcaoquadratica #parabola #desafiomatematico #ensinomedio #estudos",
+      "alt": "Desafio de função quadrática: qual é o vértice da parábola f de x igual a x ao quadrado menos 4x mais 3? Alternativas (2, −1), (−2, 15), (1, 0) e (4, 3).",
+      "comentario_dia_seguinte": "✅ Resolução: a = 1, b = −4, c = 3. xᵥ = −b/2a = 4/2 = 2. yᵥ = f(2) = 4 − 8 + 3 = −1. Vértice (2, −1). Resposta: letra A! (Os pontos (1, 0), (4, 3) e (−2, 15) até estão na parábola, mas não são o vértice.)"
     }
   ]
 }
