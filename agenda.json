@@ -105,10 +105,11 @@
       "data": "2026-12-06",
       "arquivo": "posts/012-desafio-dois-dados.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Desafio de domingo 🎲\n\nLançando 2 dados comuns, qual a chance de a soma dar exatamente 7?\n\nA) 1/12   B) 7/36   C) 1/6   D) 1/36\n\nDica: são 36 resultados possíveis. Quantos deles somam 7?\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #probabilidade #desafiomatematico #ensinomedio #estudos",
       "alt": "Desafio de probabilidade: lançando dois dados, qual a chance de a soma ser 7? Alternativas 1/12, 7/36, 1/6 e 1/36.",
-      "comentario_dia_seguinte": "✅ Resolução: com 2 dados há 6 × 6 = 36 resultados. Os que somam 7 são (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1): 6 casos. Probabilidade = 6/36 = 1/6. Resposta: letra C!"
+      "comentario_dia_seguinte": "✅ Resolução: com 2 dados há 6 × 6 = 36 resultados. Os que somam 7 são (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1): 6 casos. Probabilidade = 6/36 = 1/6. Resposta: letra C!",
+      "media_id": "18106411604543606"
     },
     {
       "data": "2026-12-07",
