@@ -109,15 +109,17 @@
       "legenda": "Desafio de domingo 🎲\n\nLançando 2 dados comuns, qual a chance de a soma dar exatamente 7?\n\nA) 1/12   B) 7/36   C) 1/6   D) 1/36\n\nDica: são 36 resultados possíveis. Quantos deles somam 7?\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #probabilidade #desafiomatematico #ensinomedio #estudos",
       "alt": "Desafio de probabilidade: lançando dois dados, qual a chance de a soma ser 7? Alternativas 1/12, 7/36, 1/6 e 1/36.",
       "comentario_dia_seguinte": "✅ Resolução: com 2 dados há 6 × 6 = 36 resultados. Os que somam 7 são (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1): 6 casos. Probabilidade = 6/36 = 1/6. Resposta: letra C!",
-      "media_id": "18106411604543606"
+      "media_id": "18106411604543606",
+      "comentario_publicado": true
     },
     {
       "data": "2026-12-07",
       "arquivo": "posts/013-areas-figuras-planas.jpg",
       "nivel": "FUNDAMENTAL",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "As 5 fórmulas de área que mais caem 📐\n\n• Quadrado: ℓ²\n• Retângulo: b · h\n• Triângulo: (b · h) / 2\n• Trapézio: (B + b) · h / 2\n• Círculo: π · r²\n\nRepare: o triângulo é a metade de um retângulo de mesma base e altura!\n\n📌 Salva e manda pra quem tá estudando geometria.\n\n#matematica #geometria #area #ensinofundamental #figurasplanas #estudos",
-      "alt": "Fórmulas de área do quadrado, retângulo, triângulo, trapézio e círculo, com o exemplo de um triângulo de base 6 e altura 4 com área 12."
+      "alt": "Fórmulas de área do quadrado, retângulo, triângulo, trapézio e círculo, com o exemplo de um triângulo de base 6 e altura 4 com área 12.",
+      "media_id": "17978498283176538"
     },
     {
       "data": "2026-12-08",
