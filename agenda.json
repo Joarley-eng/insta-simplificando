@@ -125,10 +125,11 @@
       "data": "2026-12-08",
       "arquivo": "posts/014-desafio-limite.jpg",
       "nivel": "SUPERIOR",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Desafio de Cálculo 1 🧩\n\nQuanto vale o limite de (x² − 9)/(x − 3) quando x tende a 3?\n\nA) 0   B) 3   C) 6   D) não existe\n\nCuidado: substituir direto dá 0/0, que é indeterminação, não resposta!\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#calculo #calculo1 #limites #desafiomatematico #faculdade #matematica",
       "alt": "Desafio de limite: limite de x ao quadrado menos 9 sobre x menos 3 quando x tende a 3. Alternativas 0, 3, 6 e não existe.",
-      "comentario_dia_seguinte": "✅ Resolução: fatorando, x² − 9 = (x − 3)(x + 3). Para x ≠ 3 dá pra cancelar o (x − 3), e sobra x + 3. Então o limite é 3 + 3 = 6. Resposta: letra C!"
+      "comentario_dia_seguinte": "✅ Resolução: fatorando, x² − 9 = (x − 3)(x + 3). Para x ≠ 3 dá pra cancelar o (x − 3), e sobra x + 3. Então o limite é 3 + 3 = 6. Resposta: letra C!",
+      "media_id": "18113186711526538"
     },
     {
       "data": "2026-12-09",
