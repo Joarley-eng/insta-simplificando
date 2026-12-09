@@ -129,15 +129,17 @@
       "legenda": "Desafio de Cálculo 1 🧩\n\nQuanto vale o limite de (x² − 9)/(x − 3) quando x tende a 3?\n\nA) 0   B) 3   C) 6   D) não existe\n\nCuidado: substituir direto dá 0/0, que é indeterminação, não resposta!\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#calculo #calculo1 #limites #desafiomatematico #faculdade #matematica",
       "alt": "Desafio de limite: limite de x ao quadrado menos 9 sobre x menos 3 quando x tende a 3. Alternativas 0, 3, 6 e não existe.",
       "comentario_dia_seguinte": "✅ Resolução: fatorando, x² − 9 = (x − 3)(x + 3). Para x ≠ 3 dá pra cancelar o (x − 3), e sobra x + 3. Então o limite é 3 + 3 = 6. Resposta: letra C!",
-      "media_id": "18113186711526538"
+      "media_id": "18113186711526538",
+      "comentario_publicado": true
     },
     {
       "data": "2026-12-09",
       "arquivo": "posts/015-logaritmo-resumo.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Logaritmo em 1 imagem 🔢\n\nlog₂ 8 = 3 porque 2³ = 8. O logaritmo é só o EXPOENTE!\n\nAs 3 propriedades que resolvem quase tudo:\n• log(a·b) = log a + log b\n• log(a/b) = log a − log b\n• log(aⁿ) = n · log a\n\n📌 Salva pra revisar antes da prova.\n\n#matematica #logaritmo #ensinomedio #funcaologaritmica #estudos #exatas",
-      "alt": "Resumo de logaritmo: log na base 2 de 8 é 3 porque 2 ao cubo é 8, e as propriedades do produto, da divisão e da potência."
+      "alt": "Resumo de logaritmo: log na base 2 de 8 é 3 porque 2 ao cubo é 8, e as propriedades do produto, da divisão e da potência.",
+      "media_id": "18165403177504042"
     },
     {
       "data": "2026-12-10",
