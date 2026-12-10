@@ -145,9 +145,10 @@
       "data": "2026-12-10",
       "arquivo": "posts/016-mmc-passo-a-passo.jpg",
       "nivel": "FUNDAMENTAL",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "MMC passo a passo, sem decoreba 🧮\n\nPra achar o MMC(12, 18):\n1️⃣ Coloque os números lado a lado\n2️⃣ Divida pelos primos (2, 3, 5...) enquanto der\n3️⃣ Se um número não dividir, ele desce igual\n4️⃣ Quando tudo virar 1, multiplique os divisores\n\nMMC = 2 · 2 · 3 · 3 = 36\n\n💬 Sua vez: quanto é o MMC(8, 12)? Responde aqui embaixo 👇\n\n#matematica #mmc #ensinofundamental #matematicabasica #reforcoescolar #estudos",
-      "alt": "Passo a passo do MMC de 12 e 18 por decomposição simultânea: divisões por 2, 2, 3 e 3 até chegar em 1, resultando em MMC igual a 36."
+      "alt": "Passo a passo do MMC de 12 e 18 por decomposição simultânea: divisões por 2, 2, 3 e 3 até chegar em 1, resultando em MMC igual a 36.",
+      "media_id": "17895488790687601"
     },
     {
       "data": "2026-12-11",
