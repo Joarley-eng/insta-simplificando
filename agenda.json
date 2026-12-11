@@ -154,9 +154,10 @@
       "data": "2026-12-11",
       "arquivo": "posts/017-regra-da-cadeia.jpg",
       "nivel": "SUPERIOR",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Regra da cadeia em 3 passos 🔗\n\nFunção dentro de função? Deriva a de fora, mantém a de dentro e multiplica pela derivada de dentro.\n\nh(x) = (3x² + 1)⁴\n1. Fora: u⁴ | dentro: 3x² + 1\n2. 4 · (3x² + 1)³\n3. × 6x\n\nh'(x) = 24x · (3x² + 1)³\n\n📌 Salva pra usar na próxima lista de Cálculo!\n\n#calculo #calculo1 #derivadas #regradacadeia #faculdade #engenharia",
-      "alt": "Passo a passo da regra da cadeia derivando h de x igual a 3x ao quadrado mais 1, elevado a 4, com resultado 24x vezes 3x ao quadrado mais 1, elevado ao cubo."
+      "alt": "Passo a passo da regra da cadeia derivando h de x igual a 3x ao quadrado mais 1, elevado a 4, com resultado 24x vezes 3x ao quadrado mais 1, elevado ao cubo.",
+      "media_id": "18125480566960740"
     },
     {
       "data": "2026-12-12",
