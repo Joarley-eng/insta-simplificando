@@ -172,10 +172,11 @@
       "data": "2026-12-13",
       "arquivo": "posts/019-desafio-equacao-1grau.jpg",
       "nivel": "FUNDAMENTAL",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Desafio de domingo 🧩\n\nPensei em um número, dobrei e somei 7. Deu 31. Em que número eu pensei?\n\nA) 10   B) 12   C) 14   D) 19\n\nDica: chame o número de x e monte a equação.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #equacao #desafiomatematico #ensinofundamental #estudos",
       "alt": "Desafio de equação do primeiro grau: pensei em um número, dobrei e somei 7, deu 31. Alternativas 10, 12, 14 e 19.",
-      "comentario_dia_seguinte": "✅ Resolução: chamando o número de x, temos 2x + 7 = 31. Então 2x = 31 − 7 = 24, e x = 24 ÷ 2 = 12. Conferindo: 2 · 12 + 7 = 31. Resposta: letra B!"
+      "comentario_dia_seguinte": "✅ Resolução: chamando o número de x, temos 2x + 7 = 31. Então 2x = 31 − 7 = 24, e x = 24 ÷ 2 = 12. Conferindo: 2 · 12 + 7 = 31. Resposta: letra B!",
+      "media_id": "18157929592557269"
     },
     {
       "data": "2026-12-14",
