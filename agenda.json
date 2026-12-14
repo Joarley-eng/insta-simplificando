@@ -176,15 +176,17 @@
       "legenda": "Desafio de domingo 🧩\n\nPensei em um número, dobrei e somei 7. Deu 31. Em que número eu pensei?\n\nA) 10   B) 12   C) 14   D) 19\n\nDica: chame o número de x e monte a equação.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #equacao #desafiomatematico #ensinofundamental #estudos",
       "alt": "Desafio de equação do primeiro grau: pensei em um número, dobrei e somei 7, deu 31. Alternativas 10, 12, 14 e 19.",
       "comentario_dia_seguinte": "✅ Resolução: chamando o número de x, temos 2x + 7 = 31. Então 2x = 31 − 7 = 24, e x = 24 ÷ 2 = 12. Conferindo: 2 · 12 + 7 = 31. Resposta: letra B!",
-      "media_id": "18157929592557269"
+      "media_id": "18157929592557269",
+      "comentario_publicado": true
     },
     {
       "data": "2026-12-14",
       "arquivo": "posts/020-arranjo-combinacao-permutacao.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Arranjo, combinação ou permutação? 🤔\n\nA pergunta que resolve: a ORDEM importa?\n• Usa todos os elementos → permutação (anagramas de AMOR: 4! = 24)\n• Escolhe alguns e a ordem importa → arranjo (pódio com 5 atletas: 5·4·3 = 60)\n• Escolhe alguns e a ordem não importa → combinação (dupla entre 5 pessoas: 10)\n\n💬 Escolher 3 sabores de sorvete entre 6 é arranjo ou combinação? Comenta!\n\n#matematica #analisecombinatoria #combinatoria #ensinomedio #estudos #exatas",
-      "alt": "Resumo de análise combinatória com permutação, arranjo e combinação, suas fórmulas e exemplos: anagramas de AMOR igual a 24, pódio com 5 atletas igual a 60 e duplas entre 5 pessoas igual a 10."
+      "alt": "Resumo de análise combinatória com permutação, arranjo e combinação, suas fórmulas e exemplos: anagramas de AMOR igual a 24, pódio com 5 atletas igual a 60 e duplas entre 5 pessoas igual a 10.",
+      "media_id": "18138840490831167"
     },
     {
       "data": "2026-12-15",
