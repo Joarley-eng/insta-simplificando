@@ -192,9 +192,10 @@
       "data": "2026-12-15",
       "arquivo": "posts/021-integracao-por-partes.jpg",
       "nivel": "SUPERIOR",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Integração por partes: quem é o u? 🤯\n\n∫ u dv = u·v − ∫ v du\n\nUse o LIATE: Logarítmica, Inversa trigonométrica, Algébrica, Trigonométrica, Exponencial. O que aparece primeiro na lista vira u.\n\nEm ∫ x·eˣ dx: x é algébrica (A) e vem antes da exponencial (E), então u = x.\nResultado: x·eˣ − eˣ + C\n\n📌 Salva pra hora da prova de Cálculo!\n\n#calculo #calculo2 #integral #integracaoporpartes #faculdade #engenharia",
-      "alt": "Macete LIATE para integração por partes, com a fórmula integral de u dv igual a u v menos integral de v du e o exemplo integral de x vezes e elevado a x, que dá x e elevado a x menos e elevado a x mais C."
+      "alt": "Macete LIATE para integração por partes, com a fórmula integral de u dv igual a u v menos integral de v du e o exemplo integral de x vezes e elevado a x, que dá x e elevado a x menos e elevado a x mais C.",
+      "media_id": "18070269164629992"
     },
     {
       "data": "2026-12-16",
