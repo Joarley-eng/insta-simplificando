@@ -201,10 +201,11 @@
       "data": "2026-12-16",
       "arquivo": "posts/022-desafio-vertice-parabola.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Desafio da semana 🧩\n\nQual é o vértice da parábola f(x) = x² − 4x + 3?\n\nA) (2, −1)   B) (−2, 15)   C) (1, 0)   D) (4, 3)\n\nDica: comece pelo x do vértice, xᵥ = −b/2a, e depois calcule f(xᵥ).\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #funcaoquadratica #parabola #desafiomatematico #ensinomedio #estudos",
       "alt": "Desafio de função quadrática: qual é o vértice da parábola f de x igual a x ao quadrado menos 4x mais 3? Alternativas (2, −1), (−2, 15), (1, 0) e (4, 3).",
-      "comentario_dia_seguinte": "✅ Resolução: a = 1, b = −4, c = 3. xᵥ = −b/2a = 4/2 = 2. yᵥ = f(2) = 4 − 8 + 3 = −1. Vértice (2, −1). Resposta: letra A! (Os pontos (1, 0), (4, 3) e (−2, 15) até estão na parábola, mas não são o vértice.)"
+      "comentario_dia_seguinte": "✅ Resolução: a = 1, b = −4, c = 3. xᵥ = −b/2a = 4/2 = 2. yᵥ = f(2) = 4 − 8 + 3 = −1. Vértice (2, −1). Resposta: letra A! (Os pontos (1, 0), (4, 3) e (−2, 15) até estão na parábola, mas não são o vértice.)",
+      "media_id": "18401881657162364"
     },
     {
       "data": "2026-12-17",
