@@ -205,15 +205,17 @@
       "legenda": "Desafio da semana 🧩\n\nQual é o vértice da parábola f(x) = x² − 4x + 3?\n\nA) (2, −1)   B) (−2, 15)   C) (1, 0)   D) (4, 3)\n\nDica: comece pelo x do vértice, xᵥ = −b/2a, e depois calcule f(xᵥ).\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #funcaoquadratica #parabola #desafiomatematico #ensinomedio #estudos",
       "alt": "Desafio de função quadrática: qual é o vértice da parábola f de x igual a x ao quadrado menos 4x mais 3? Alternativas (2, −1), (−2, 15), (1, 0) e (4, 3).",
       "comentario_dia_seguinte": "✅ Resolução: a = 1, b = −4, c = 3. xᵥ = −b/2a = 4/2 = 2. yᵥ = f(2) = 4 − 8 + 3 = −1. Vértice (2, −1). Resposta: letra A! (Os pontos (1, 0), (4, 3) e (−2, 15) até estão na parábola, mas não são o vértice.)",
-      "media_id": "18401881657162364"
+      "media_id": "18401881657162364",
+      "comentario_publicado": true
     },
     {
       "data": "2026-12-17",
       "arquivo": "posts/023-criterios-divisibilidade.jpg",
       "nivel": "FUNDAMENTAL",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Critérios de divisibilidade: descubra se um número divide o outro sem fazer a conta ✅\n\n• Por 2: termina em número par\n• Por 3: a soma dos algarismos é divisível por 3\n• Por 5: termina em 0 ou 5\n• Por 9: a soma dos algarismos é divisível por 9\n\nNa imagem tem também o 4, o 6 e o 10, cada um com exemplo.\n\n📌 Salva pra consultar na hora da lição!\n\n#matematica #divisibilidade #ensinofundamental #dicasdematematica #estudos #matematicabasica",
-      "alt": "Tabela com os critérios de divisibilidade por 2, 3, 4, 5, 6, 9 e 10, cada um com um exemplo: 348 por 2, 471 por 3, 1.316 por 4, 785 por 5, 942 por 6, 3.519 por 9 e 2.730 por 10."
+      "alt": "Tabela com os critérios de divisibilidade por 2, 3, 4, 5, 6, 9 e 10, cada um com um exemplo: 348 por 2, 471 por 3, 1.316 por 4, 785 por 5, 942 por 6, 3.519 por 9 e 2.730 por 10.",
+      "media_id": "18136277623693617"
     },
     {
       "data": "2026-12-18",
