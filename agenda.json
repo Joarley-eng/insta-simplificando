@@ -221,9 +221,10 @@
       "data": "2026-12-18",
       "arquivo": "posts/024-regra-de-lhopital.jpg",
       "nivel": "SUPERIOR",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Regra de L'Hôpital passo a passo 🧠\n\nO limite deu 0/0 ou ∞/∞? Derive o numerador e o denominador separadamente e calcule o limite de novo.\n\nExemplo: lim (1 − cos x)/x² com x → 0\n1️⃣ Substituindo, dá 0/0\n2️⃣ Derivando: sen x/(2x), ainda 0/0\n3️⃣ Derivando de novo: cos x/2 → 1/2\n\n⚠️ Não é a regra do quociente: cada parte é derivada sozinha.\n\n💬 Já usou L'Hôpital duas vezes seguidas numa prova? Conta aqui!\n\n#calculo #calculo1 #limites #lhopital #faculdade #engenharia",
-      "alt": "Passo a passo da regra de L'Hôpital no limite de 1 menos cosseno de x sobre x ao quadrado com x tendendo a 0: dá 0 sobre 0, derivando fica seno de x sobre 2x, ainda 0 sobre 0, derivando de novo fica cosseno de x sobre 2, e o limite vale 1/2."
+      "alt": "Passo a passo da regra de L'Hôpital no limite de 1 menos cosseno de x sobre x ao quadrado com x tendendo a 0: dá 0 sobre 0, derivando fica seno de x sobre 2x, ainda 0 sobre 0, derivando de novo fica cosseno de x sobre 2, e o limite vale 1/2.",
+      "media_id": "18118592941869184"
     },
     {
       "data": "2026-12-19",
