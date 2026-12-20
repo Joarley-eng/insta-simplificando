@@ -268,6 +268,64 @@
       "status": "aprovado",
       "legenda": "Volumes dos sólidos: a tabela para salvar 📦\n\nCubo: a³ · Paralelepípedo: a·b·c · Prisma: Ab·h · Cilindro: π·r²·h\nPirâmide: Ab·h/3 · Cone: π·r²·h/3 · Esfera: 4·π·r³/3\n\nMacete: com a mesma base e a mesma altura, a pirâmide é 1/3 do prisma e o cone é 1/3 do cilindro.\n\n📌 Salva pra revisar geometria espacial e manda pra quem vai fazer prova!\n\n#matematica #geometriaespacial #geometria #volume #ensinomedio #estudos",
       "alt": "Tabela de fórmulas de volume: cubo a ao cubo, paralelepípedo a vezes b vezes c, prisma área da base vezes altura, cilindro pi r ao quadrado h, pirâmide área da base vezes altura sobre 3, cone pi r ao quadrado h sobre 3 e esfera 4 pi r ao cubo sobre 3."
+    },
+    {
+      "data": "2026-12-24",
+      "arquivo": "posts/030-desafio-expressao-numerica.jpg",
+      "nivel": "FUNDAMENTAL",
+      "status": "aprovado",
+      "legenda": "Desafio de véspera de Natal 🧩🎄\n\nQuanto vale 2 + 3 × 4² ÷ 6 − 1?\n\nA) 7   B) 9   C) 13   D) 25\n\nDica: a ordem das operações faz toda a diferença!\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #expressaonumerica #desafiomatematico #ensinofundamental #estudos",
+      "alt": "Desafio de expressão numérica: quanto vale 2 mais 3 vezes 4 ao quadrado dividido por 6 menos 1? Alternativas 7, 9, 13 e 25.",
+      "comentario_dia_seguinte": "✅ Resolução: primeiro a potência: 4² = 16. Depois × e ÷ da esquerda para a direita: 3 × 16 = 48 e 48 ÷ 6 = 8. Por fim + e −: 2 + 8 − 1 = 9. Resposta: letra B! (Quem fez 3 × 4 = 12 antes de elevar ao quadrado chegou em 25, a pegadinha do desafio.)"
+    },
+    {
+      "data": "2026-12-25",
+      "arquivo": "posts/031-macete-trigonometria-triangulo.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Seno, cosseno e tangente sem confusão 📐\n\nMacete SOH CAH TOA:\nSeno = Oposto / Hipotenusa\nCosseno = Adjacente / Hipotenusa\nTangente = Oposto / Adjacente\n\nNo triângulo 3, 4, 5: sen α = 3/5, cos α = 4/5 e tg α = 3/4.\n\n📌 Salva pra não esquecer na prova e marca quem sempre troca o seno com o cosseno!\n\n#matematica #trigonometria #trianguloretangulo #macete #ensinomedio #estudos",
+      "alt": "Triângulo retângulo com catetos 3 e 4 e hipotenusa 5, ângulo alfa oposto ao lado 3. Macete SOH CAH TOA: seno igual a oposto sobre hipotenusa, 3/5; cosseno igual a adjacente sobre hipotenusa, 4/5; tangente igual a oposto sobre adjacente, 3/4."
+    },
+    {
+      "data": "2026-12-26",
+      "arquivo": "posts/032-tabela-integrais-imediatas.jpg",
+      "nivel": "SUPERIOR",
+      "status": "aprovado",
+      "legenda": "Integrais imediatas: a tabela para salvar ∫\n\nSão as primitivas que você usa em quase toda conta de Cálculo. Lembre: a 1ª fórmula vale só para n ≠ −1 (para n = −1, a integral é ln|x|) e nunca esqueça o + C!\n\n📌 Salva para a próxima lista de Cálculo e manda pro colega da turma!\n\n#matematica #calculo #integral #calculo1 #engenharia #ensinosuperior",
+      "alt": "Tabela de integrais imediatas: integral de x elevado a n é x elevado a n mais 1 sobre n mais 1; de 1 sobre x é ln de módulo de x; de e elevado a x é e elevado a x; de a elevado a x é a elevado a x sobre ln a; de seno é menos cosseno; de cosseno é seno; de secante ao quadrado é tangente; de 1 sobre 1 mais x ao quadrado é arco tangente; todas mais C."
+    },
+    {
+      "data": "2026-12-27",
+      "arquivo": "posts/033-desafio-sistema-carros-motos.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Desafio de domingo 🧩🚗🏍️\n\nNum estacionamento há 20 veículos, entre carros e motos, e 64 rodas no total. Quantas são as motos?\n\nA) 6   B) 8   C) 10   D) 12\n\nDica: carro tem 4 rodas, moto tem 2.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #sistemalinear #desafiomatematico #ensinomedio #estudos",
+      "alt": "Desafio de sistema linear: num estacionamento há 20 veículos, entre carros e motos, e 64 rodas no total; quantas são as motos? Alternativas 6, 8, 10 e 12.",
+      "comentario_dia_seguinte": "✅ Resolução: c + m = 20 e 4c + 2m = 64. Da 1ª, m = 20 − c. Substituindo: 4c + 2(20 − c) = 64 → 2c + 40 = 64 → c = 12. Então m = 20 − 12 = 8 motos. Resposta: letra B! (Quem marcou 12 achou os carros, não as motos.)"
+    },
+    {
+      "data": "2026-12-28",
+      "arquivo": "posts/034-macete-decimais-10-100-1000.jpg",
+      "nivel": "FUNDAMENTAL",
+      "status": "aprovado",
+      "legenda": "Multiplicar decimal por 10, 100 ou 1000 sem fazer conta 🤯\n\nConte os zeros e ande com a vírgula:\n× → vírgula para a direita (3,75 × 100 = 375)\n÷ → vírgula para a esquerda (48,2 ÷ 100 = 0,482)\nFaltou casa? Complete com zeros.\n\n📌 Salva e manda pra quem ainda arma a conta toda!\n\n#matematica #numerosdecimais #macete #ensinofundamental #estudos",
+      "alt": "Macete de decimais: multiplicar por 10, 100 e 1000 move a vírgula para a direita, 3,75 vira 37,5, 375 e 3.750; dividir move a vírgula para a esquerda, 48,2 vira 4,82, 0,482 e 0,0482."
+    },
+    {
+      "data": "2026-12-29",
+      "arquivo": "posts/035-derivada-implicita.jpg",
+      "nivel": "SUPERIOR",
+      "status": "aprovado",
+      "legenda": "Derivada implícita passo a passo 🧠\n\nQuando não dá para isolar o y, derive tudo em relação a x e lembre: y depende de x, então a derivada de y² é 2y · y′ (regra da cadeia).\n\nEm x² + y² = 25, no ponto (3, 4), a inclinação da reta tangente é −3/4.\n\n💬 Ficou alguma dúvida? Pergunta nos comentários!\n\n#matematica #calculo #derivada #calculo1 #engenharia #ensinosuperior",
+      "alt": "Passo a passo da derivada implícita de x ao quadrado mais y ao quadrado igual a 25: derivando, 2x mais 2y vezes y linha igual a 0; isolando, y linha igual a menos x sobre y; no ponto (3, 4), y linha igual a menos 3/4."
+    },
+    {
+      "data": "2026-12-30",
+      "arquivo": "posts/036-media-moda-mediana.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Média, moda e mediana em 1 imagem 📊\n\nCom os dados 2, 3, 3, 5, 7, 10:\nMédia = 30 ÷ 6 = 5\nModa = 3 (o que mais aparece)\nMediana = (3 + 5) ÷ 2 = 4 (o do meio, com os dados em ordem)\n\n📌 Salva pra revisar estatística e comenta: qual das três você sempre confunde?\n\n#matematica #estatistica #media #mediana #ensinomedio #estudos",
+      "alt": "Resumo de estatística com os dados 2, 3, 3, 5, 7 e 10: média é soma dividida pela quantidade, 30 dividido por 6 igual a 5; moda é o valor que mais aparece, 3; mediana é o valor do meio, 3 mais 5 dividido por 2 igual a 4."
     }
   ]
 }
