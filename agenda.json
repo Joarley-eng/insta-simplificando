@@ -239,10 +239,11 @@
       "data": "2026-12-20",
       "arquivo": "posts/026-desafio-regra-de-tres.jpg",
       "nivel": "FUNDAMENTAL",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Desafio de domingo 🧩\n\n4 pedreiros fazem um muro em 6 dias. Em quantos dias 3 pedreiros, no mesmo ritmo, fazem o mesmo muro?\n\nA) 4,5 dias   B) 5 dias   C) 8 dias   D) 9 dias\n\nDica: com menos gente trabalhando, a obra demora mais.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #regradetres #desafiomatematico #ensinofundamental #estudos",
       "alt": "Desafio de regra de três: 4 pedreiros fazem um muro em 6 dias; em quantos dias 3 pedreiros, no mesmo ritmo, fazem o mesmo muro? Alternativas 4,5 dias, 5 dias, 8 dias e 9 dias.",
-      "comentario_dia_seguinte": "✅ Resolução: é uma regra de três INVERSA (menos pedreiros → mais dias). O muro todo dá 4 × 6 = 24 \"dias de trabalho de pedreiro\". Com 3 pedreiros: 24 ÷ 3 = 8 dias. Resposta: letra C! (Quem marcou 4,5 fez a regra de três direta, a pegadinha do desafio.)"
+      "comentario_dia_seguinte": "✅ Resolução: é uma regra de três INVERSA (menos pedreiros → mais dias). O muro todo dá 4 × 6 = 24 \"dias de trabalho de pedreiro\". Com 3 pedreiros: 24 ÷ 3 = 8 dias. Resposta: letra C! (Quem marcou 4,5 fez a regra de três direta, a pegadinha do desafio.)",
+      "media_id": "17958033780346576"
     },
     {
       "data": "2026-12-21",
