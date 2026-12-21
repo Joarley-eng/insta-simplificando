@@ -243,15 +243,17 @@
       "legenda": "Desafio de domingo 🧩\n\n4 pedreiros fazem um muro em 6 dias. Em quantos dias 3 pedreiros, no mesmo ritmo, fazem o mesmo muro?\n\nA) 4,5 dias   B) 5 dias   C) 8 dias   D) 9 dias\n\nDica: com menos gente trabalhando, a obra demora mais.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #regradetres #desafiomatematico #ensinofundamental #estudos",
       "alt": "Desafio de regra de três: 4 pedreiros fazem um muro em 6 dias; em quantos dias 3 pedreiros, no mesmo ritmo, fazem o mesmo muro? Alternativas 4,5 dias, 5 dias, 8 dias e 9 dias.",
       "comentario_dia_seguinte": "✅ Resolução: é uma regra de três INVERSA (menos pedreiros → mais dias). O muro todo dá 4 × 6 = 24 \"dias de trabalho de pedreiro\". Com 3 pedreiros: 24 ÷ 3 = 8 dias. Resposta: letra C! (Quem marcou 4,5 fez a regra de três direta, a pegadinha do desafio.)",
-      "media_id": "17958033780346576"
+      "media_id": "17958033780346576",
+      "comentario_publicado": true
     },
     {
       "data": "2026-12-21",
       "arquivo": "posts/027-progressao-geometrica.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "PG em 1 imagem 📈\n\nNa PG, cada termo é o anterior vezes a razão q. Em 2, 6, 18, 54, ... a razão é 3.\n\n• Termo geral: aₙ = a₁ · qⁿ⁻¹\n• Soma dos n primeiros: Sₙ = a₁ · (qⁿ − 1)/(q − 1)\n• Soma infinita (só se −1 < q < 1): S∞ = a₁/(1 − q)\n\n📌 Salva e 💬 comenta: qual é o 5º termo da PG 3, 6, 12, ...?\n\n#matematica #progressaogeometrica #sequencias #ensinomedio #estudos #exatas",
-      "alt": "Resumo de progressão geométrica com a sequência 2, 6, 18, 54 de razão 3, a fórmula do termo geral com a₆ igual a 486, a soma dos n primeiros termos com S₄ igual a 80 e a soma infinita, com o exemplo 1 mais 1/2 mais 1/4 igual a 2."
+      "alt": "Resumo de progressão geométrica com a sequência 2, 6, 18, 54 de razão 3, a fórmula do termo geral com a₆ igual a 486, a soma dos n primeiros termos com S₄ igual a 80 e a soma infinita, com o exemplo 1 mais 1/2 mais 1/4 igual a 2.",
+      "media_id": "17920673751580145"
     },
     {
       "data": "2026-12-22",
