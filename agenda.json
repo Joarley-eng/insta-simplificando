@@ -263,15 +263,17 @@
       "legenda": "Desafio de Álgebra Linear 🧩\n\nQuais são os autovalores da matriz A = [2 1; 1 2]?\n\nA) 1 e 3   B) 2 e 2   C) 0 e 4   D) −1 e 3\n\nDica: monte det(A − λI) = 0 e resolva a equação do 2º grau.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#algebralinear #matrizes #autovalores #desafiomatematico #faculdade #engenharia",
       "alt": "Desafio de Álgebra Linear: quais são os autovalores da matriz A de linhas 2, 1 e 1, 2? Alternativas 1 e 3, 2 e 2, 0 e 4, menos 1 e 3.",
       "comentario_dia_seguinte": "✅ Resolução: det(A − λI) = (2 − λ)² − 1·1 = 0 → (2 − λ)² = 1 → 2 − λ = ±1 → λ = 1 ou λ = 3. Resposta: letra A! Conferindo: a soma dos autovalores (1 + 3 = 4) é o traço 2 + 2, e o produto (1 · 3 = 3) é o determinante 2·2 − 1·1.",
-      "media_id": "18484929652189239"
+      "media_id": "18484929652189239",
+      "comentario_publicado": true
     },
     {
       "data": "2026-12-23",
       "arquivo": "posts/029-volumes-solidos.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Volumes dos sólidos: a tabela para salvar 📦\n\nCubo: a³ · Paralelepípedo: a·b·c · Prisma: Ab·h · Cilindro: π·r²·h\nPirâmide: Ab·h/3 · Cone: π·r²·h/3 · Esfera: 4·π·r³/3\n\nMacete: com a mesma base e a mesma altura, a pirâmide é 1/3 do prisma e o cone é 1/3 do cilindro.\n\n📌 Salva pra revisar geometria espacial e manda pra quem vai fazer prova!\n\n#matematica #geometriaespacial #geometria #volume #ensinomedio #estudos",
-      "alt": "Tabela de fórmulas de volume: cubo a ao cubo, paralelepípedo a vezes b vezes c, prisma área da base vezes altura, cilindro pi r ao quadrado h, pirâmide área da base vezes altura sobre 3, cone pi r ao quadrado h sobre 3 e esfera 4 pi r ao cubo sobre 3."
+      "alt": "Tabela de fórmulas de volume: cubo a ao cubo, paralelepípedo a vezes b vezes c, prisma área da base vezes altura, cilindro pi r ao quadrado h, pirâmide área da base vezes altura sobre 3, cone pi r ao quadrado h sobre 3 e esfera 4 pi r ao cubo sobre 3.",
+      "media_id": "17936865828163469"
     },
     {
       "data": "2026-12-24",
