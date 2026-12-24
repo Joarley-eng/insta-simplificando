@@ -279,10 +279,11 @@
       "data": "2026-12-24",
       "arquivo": "posts/030-desafio-expressao-numerica.jpg",
       "nivel": "FUNDAMENTAL",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Desafio de véspera de Natal 🧩🎄\n\nQuanto vale 2 + 3 × 4² ÷ 6 − 1?\n\nA) 7   B) 9   C) 13   D) 25\n\nDica: a ordem das operações faz toda a diferença!\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #expressaonumerica #desafiomatematico #ensinofundamental #estudos",
       "alt": "Desafio de expressão numérica: quanto vale 2 mais 3 vezes 4 ao quadrado dividido por 6 menos 1? Alternativas 7, 9, 13 e 25.",
-      "comentario_dia_seguinte": "✅ Resolução: primeiro a potência: 4² = 16. Depois × e ÷ da esquerda para a direita: 3 × 16 = 48 e 48 ÷ 6 = 8. Por fim + e −: 2 + 8 − 1 = 9. Resposta: letra B! (Quem fez 3 × 4 = 12 antes de elevar ao quadrado chegou em 25, a pegadinha do desafio.)"
+      "comentario_dia_seguinte": "✅ Resolução: primeiro a potência: 4² = 16. Depois × e ÷ da esquerda para a direita: 3 × 16 = 48 e 48 ÷ 6 = 8. Por fim + e −: 2 + 8 − 1 = 9. Resposta: letra B! (Quem fez 3 × 4 = 12 antes de elevar ao quadrado chegou em 25, a pegadinha do desafio.)",
+      "media_id": "17998619823075451"
     },
     {
       "data": "2026-12-25",
