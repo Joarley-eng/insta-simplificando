@@ -299,9 +299,10 @@
       "data": "2026-12-26",
       "arquivo": "posts/032-tabela-integrais-imediatas.jpg",
       "nivel": "SUPERIOR",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Integrais imediatas: a tabela para salvar ∫\n\nSão as primitivas que você usa em quase toda conta de Cálculo. Lembre: a 1ª fórmula vale só para n ≠ −1 (para n = −1, a integral é ln|x|) e nunca esqueça o + C!\n\n📌 Salva para a próxima lista de Cálculo e manda pro colega da turma!\n\n#matematica #calculo #integral #calculo1 #engenharia #ensinosuperior",
-      "alt": "Tabela de integrais imediatas: integral de x elevado a n é x elevado a n mais 1 sobre n mais 1; de 1 sobre x é ln de módulo de x; de e elevado a x é e elevado a x; de a elevado a x é a elevado a x sobre ln a; de seno é menos cosseno; de cosseno é seno; de secante ao quadrado é tangente; de 1 sobre 1 mais x ao quadrado é arco tangente; todas mais C."
+      "alt": "Tabela de integrais imediatas: integral de x elevado a n é x elevado a n mais 1 sobre n mais 1; de 1 sobre x é ln de módulo de x; de e elevado a x é e elevado a x; de a elevado a x é a elevado a x sobre ln a; de seno é menos cosseno; de cosseno é seno; de secante ao quadrado é tangente; de 1 sobre 1 mais x ao quadrado é arco tangente; todas mais C.",
+      "media_id": "18357956797250932"
     },
     {
       "data": "2026-12-27",
