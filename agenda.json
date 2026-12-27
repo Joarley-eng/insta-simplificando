@@ -308,10 +308,11 @@
       "data": "2026-12-27",
       "arquivo": "posts/033-desafio-sistema-carros-motos.jpg",
       "nivel": "MÉDIO",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Desafio de domingo 🧩🚗🏍️\n\nNum estacionamento há 20 veículos, entre carros e motos, e 64 rodas no total. Quantas são as motos?\n\nA) 6   B) 8   C) 10   D) 12\n\nDica: carro tem 4 rodas, moto tem 2.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #sistemalinear #desafiomatematico #ensinomedio #estudos",
       "alt": "Desafio de sistema linear: num estacionamento há 20 veículos, entre carros e motos, e 64 rodas no total; quantas são as motos? Alternativas 6, 8, 10 e 12.",
-      "comentario_dia_seguinte": "✅ Resolução: c + m = 20 e 4c + 2m = 64. Da 1ª, m = 20 − c. Substituindo: 4c + 2(20 − c) = 64 → 2c + 40 = 64 → c = 12. Então m = 20 − 12 = 8 motos. Resposta: letra B! (Quem marcou 12 achou os carros, não as motos.)"
+      "comentario_dia_seguinte": "✅ Resolução: c + m = 20 e 4c + 2m = 64. Da 1ª, m = 20 − c. Substituindo: 4c + 2(20 − c) = 64 → 2c + 40 = 64 → c = 12. Então m = 20 − 12 = 8 motos. Resposta: letra B! (Quem marcou 12 achou os carros, não as motos.)",
+      "media_id": "18158983081551095"
     },
     {
       "data": "2026-12-28",
