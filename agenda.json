@@ -336,6 +336,64 @@
       "status": "aprovado",
       "legenda": "Média, moda e mediana em 1 imagem 📊\n\nCom os dados 2, 3, 3, 5, 7, 10:\nMédia = 30 ÷ 6 = 5\nModa = 3 (o que mais aparece)\nMediana = (3 + 5) ÷ 2 = 4 (o do meio, com os dados em ordem)\n\n📌 Salva pra revisar estatística e comenta: qual das três você sempre confunde?\n\n#matematica #estatistica #media #mediana #ensinomedio #estudos",
       "alt": "Resumo de estatística com os dados 2, 3, 3, 5, 7 e 10: média é soma dividida pela quantidade, 30 dividido por 6 igual a 5; moda é o valor que mais aparece, 3; mediana é o valor do meio, 3 mais 5 dividido por 2 igual a 4."
+    },
+    {
+      "data": "2026-12-31",
+      "arquivo": "posts/037-angulos-internos-poligono.jpg",
+      "nivel": "FUNDAMENTAL",
+      "status": "aprovado",
+      "legenda": "Soma dos ângulos internos de qualquer polígono 📐\n\nS = (n − 2) × 180°, onde n é o número de lados.\nTriângulo: 180° · Quadrilátero: 360° · Pentágono: 540° · Hexágono: 720°\n\nO segredo: de um vértice saem n − 2 triângulos, e cada um tem 180°.\n\n📌 Salva pra revisar e comenta: quanto dá para um octógono?\n\n#matematica #geometria #poligonos #angulos #ensinofundamental #estudos",
+      "alt": "Macete da soma dos ângulos internos de um polígono: S igual a n menos 2 vezes 180 graus. Triângulo 180°, quadrilátero 360°, pentágono 540° e hexágono 720°. Num polígono regular, cada ângulo é S dividido por n; no hexágono, 120°."
+    },
+    {
+      "data": "2027-01-01",
+      "arquivo": "posts/038-determinante-sarrus.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Determinante passo a passo 🧮\n\nOrdem 2: diagonal principal menos diagonal secundária.\nOrdem 3: regra de Sarrus — repita as 2 primeiras colunas, some os produtos das diagonais de um lado e subtraia os do outro.\n\nNo exemplo: 40 − 39 = 1.\n\n💬 Ficou com dúvida em alguma diagonal? Pergunta aqui nos comentários!\n\n#matematica #matrizes #determinante #sarrus #ensinomedio #estudos",
+      "alt": "Passo a passo de determinantes: a matriz 2 por 2 com linhas 3, 2 e 1, 4 tem determinante 3 vezes 4 menos 2 vezes 1, igual a 10. A matriz 3 por 3 com linhas 1, 2, 3; 0, 1, 4; 5, 6, 0, pela regra de Sarrus, tem diagonais somando 40 e 39, e determinante 1."
+    },
+    {
+      "data": "2027-01-02",
+      "arquivo": "posts/039-integral-substituicao.jpg",
+      "nivel": "SUPERIOR",
+      "status": "aprovado",
+      "legenda": "Integral por substituição em 4 passos 🧠\n\n1. Escolha u (a função de dentro): u = x²\n2. Derive: du = 2x dx\n3. Substitua e integre: ∫ cos u du = sen u + C\n4. Volte para x: sen(x²) + C\n\nDica de ouro: derive o resultado para conferir!\n\n📌 Salva pra usar na próxima lista de Cálculo.\n\n#matematica #calculo #integral #calculo1 #engenharia #ensinosuperior",
+      "alt": "Passo a passo da integral por substituição de 2x vezes cosseno de x ao quadrado: u igual a x ao quadrado, du igual a 2x dx, a integral vira integral de cosseno de u du, igual a seno de u mais C, e o resultado é seno de x ao quadrado mais C."
+    },
+    {
+      "data": "2027-01-03",
+      "arquivo": "posts/040-desafio-equacao-exponencial.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Desafio de domingo 🧩\n\nQual é o valor de x em 2ˣ⁺¹ = 32?\n\nA) 3   B) 4   C) 5   D) 16\n\nDica: escreva 32 como potência de 2.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #exponencial #desafiomatematico #potencias #ensinomedio #estudos",
+      "alt": "Desafio de equação exponencial: qual é o valor de x em 2 elevado a x mais 1 igual a 32? Alternativas 3, 4, 5 e 16.",
+      "comentario_dia_seguinte": "✅ Resolução: 32 = 2⁵, então 2ˣ⁺¹ = 2⁵. Bases iguais → expoentes iguais: x + 1 = 5 → x = 4. Resposta: letra B! (Quem marcou 5 esqueceu de tirar o 1 do expoente.)"
+    },
+    {
+      "data": "2027-01-04",
+      "arquivo": "posts/041-propriedades-potencias.jpg",
+      "nivel": "FUNDAMENTAL",
+      "status": "aprovado",
+      "legenda": "Propriedades das potências: tabela para salvar 📌\n\nMultiplicação de mesma base → soma os expoentes\nDivisão de mesma base → subtrai os expoentes\nPotência de potência → multiplica os expoentes\nExpoente zero → dá 1\nExpoente negativo → inverte a base\n\n💬 Qual delas mais te confunde? Comenta aí!\n\n#matematica #potenciacao #potencias #ensinofundamental #estudos",
+      "alt": "Tabela de propriedades das potências com exemplos: a elevado a m vezes a elevado a n é a elevado a m mais n, como 2³ vezes 2² igual a 32; divisão subtrai expoentes, 5⁴ dividido por 5² igual a 25; potência de potência multiplica expoentes, 3² elevado a 3 igual a 729; a vezes b elevado a n, 2 vezes 5 ao quadrado igual a 100; a elevado a 0 igual a 1; a elevado a menos n igual a 1 sobre a elevado a n, 2 elevado a menos 3 igual a 1/8."
+    },
+    {
+      "data": "2027-01-05",
+      "arquivo": "posts/042-desafio-serie-geometrica.jpg",
+      "nivel": "SUPERIOR",
+      "status": "aprovado",
+      "legenda": "Desafio de Cálculo ♾️\n\nQuanto vale a soma infinita 1/2 + 1/4 + 1/8 + 1/16 + ⋯ ?\n\nA) 1/2   B) 1   C) 2   D) ∞\n\nDica: é uma série geométrica.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #calculo #series #desafiomatematico #ensinosuperior #engenharia",
+      "alt": "Desafio de série geométrica: quanto vale a soma infinita 1/2 mais 1/4 mais 1/8 mais 1/16 e assim por diante? Alternativas 1/2, 1, 2 e infinito.",
+      "comentario_dia_seguinte": "✅ Resolução: é uma série geométrica com 1º termo a = 1/2 e razão q = 1/2. Como |q| < 1, ela converge e S = a ÷ (1 − q) = (1/2) ÷ (1/2) = 1. Resposta: letra B! (Quem marcou 2 somou a partir do 1: 1 + 1/2 + 1/4 + ⋯ = 2.)"
+    },
+    {
+      "data": "2027-01-06",
+      "arquivo": "posts/043-equacao-circunferencia.jpg",
+      "nivel": "MÉDIO",
+      "status": "aprovado",
+      "legenda": "Equação da circunferência em 1 imagem ⭕\n\n(x − a)² + (y − b)² = r² → centro (a, b) e raio r.\n\nEm x² + y² − 4x + 6y − 12 = 0, completando quadrados:\n(x − 2)² + (y + 3)² = 25 → centro (2, −3) e raio 5.\n\n📌 Salva pra revisar geometria analítica e manda pra quem tá estudando!\n\n#matematica #geometriaanalitica #circunferencia #ensinomedio #estudos",
+      "alt": "Resumo da equação da circunferência: x menos a ao quadrado mais y menos b ao quadrado igual a r ao quadrado, com centro (a, b) e raio r. Exemplo: x² mais y² menos 4x mais 6y menos 12 igual a 0, completando quadrados, vira x menos 2 ao quadrado mais y mais 3 ao quadrado igual a 25: centro (2, −3) e raio 5."
     }
   ]
 }
