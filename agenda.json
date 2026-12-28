@@ -312,15 +312,17 @@
       "legenda": "Desafio de domingo 🧩🚗🏍️\n\nNum estacionamento há 20 veículos, entre carros e motos, e 64 rodas no total. Quantas são as motos?\n\nA) 6   B) 8   C) 10   D) 12\n\nDica: carro tem 4 rodas, moto tem 2.\n\n💬 Comenta sua resposta! Amanhã eu coloco a resolução aqui nos comentários.\n\n#matematica #sistemalinear #desafiomatematico #ensinomedio #estudos",
       "alt": "Desafio de sistema linear: num estacionamento há 20 veículos, entre carros e motos, e 64 rodas no total; quantas são as motos? Alternativas 6, 8, 10 e 12.",
       "comentario_dia_seguinte": "✅ Resolução: c + m = 20 e 4c + 2m = 64. Da 1ª, m = 20 − c. Substituindo: 4c + 2(20 − c) = 64 → 2c + 40 = 64 → c = 12. Então m = 20 − 12 = 8 motos. Resposta: letra B! (Quem marcou 12 achou os carros, não as motos.)",
-      "media_id": "18158983081551095"
+      "media_id": "18158983081551095",
+      "comentario_publicado": true
     },
     {
       "data": "2026-12-28",
       "arquivo": "posts/034-macete-decimais-10-100-1000.jpg",
       "nivel": "FUNDAMENTAL",
-      "status": "aprovado",
+      "status": "publicado",
       "legenda": "Multiplicar decimal por 10, 100 ou 1000 sem fazer conta 🤯\n\nConte os zeros e ande com a vírgula:\n× → vírgula para a direita (3,75 × 100 = 375)\n÷ → vírgula para a esquerda (48,2 ÷ 100 = 0,482)\nFaltou casa? Complete com zeros.\n\n📌 Salva e manda pra quem ainda arma a conta toda!\n\n#matematica #numerosdecimais #macete #ensinofundamental #estudos",
-      "alt": "Macete de decimais: multiplicar por 10, 100 e 1000 move a vírgula para a direita, 3,75 vira 37,5, 375 e 3.750; dividir move a vírgula para a esquerda, 48,2 vira 4,82, 0,482 e 0,0482."
+      "alt": "Macete de decimais: multiplicar por 10, 100 e 1000 move a vírgula para a direita, 3,75 vira 37,5, 375 e 3.750; dividir move a vírgula para a esquerda, 48,2 vira 4,82, 0,482 e 0,0482.",
+      "media_id": "18037121858915748"
     },
     {
       "data": "2026-12-29",
